@@ -1,0 +1,286 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.topBar {
+    background-color: black;
+    color: white;
+    padding: 11px 0;
+    text-align: center;
+}
+.holdNavbar{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    width: 63%;
+    margin: auto;
+    padding: 20px 0px;
+}
+
+.navBar .logo img {
+    width: 160px;
+}
+
+.navBar .menu {
+    display: flex;
+    gap: 45px;
+}
+
+.navBar .menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 22px
+}
+
+.navBar .buttonIcon {
+    display: flex;
+    gap: 15px;
+}
+
+.navBar .buttonIcon .icon {
+    font-size: 22px;
+}
+
+.hero {
+    background-image: url("./asset/watch_for_hero.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    width: 100vw;
+    height: 85vh;
+}
+
+.hero .text_container {
+    margin-left: 19vw;
+}
+
+.hero .text_container h4 {
+    font-size: 35px;
+    font-weight: 400;
+    color: rgba(106, 105, 105, 0.828);
+}
+
+.hero .text_container h2 {
+    font-size: 5.6rem;
+    font-weight: 500;
+}
+
+.hero .text_container button {
+    font-size: 23px;
+    padding: 12px 25px;
+    margin-top: 30px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.865);
+    border-radius: 8px;
+}
+
+.feature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 63%;
+    margin: auto;
+    padding-top: 35px;
+}
+
+.feature .feature_image {
+    min-width: 50%;
+    position: relative;
+}
+
+.feature .feature_image img {
+    position: relative;
+    z-index: 4;
+}
+
+.feature .feature_image .box_one {
+    width: 70%;
+    min-height: 450px;
+    background-color: #dee2fc8a;
+    border-radius: 20px;
+    position: absolute;
+    top: 0px;
+    left: 35px;
+    z-index: 2;
+}
+
+.feature .feature_image .box_two {
+    width: 70%;
+    min-height: 450px;
+    background-color: #dee2fc8a;
+    border-radius: 20px;
+    position: absolute;
+    top: 60px;
+    right: 78px;
+    z-index: 3;
+}
+
+.feature .feature_list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    min-width: 50%;
+}
+
+.feature .feature_list .feature_card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.feature .feature_list .feature_card img {
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.feature .feature_list .feature_card .feature_card_text .feature_card_title {
+    font-size: 20px;
+}
+
+.feature .feature_list .feature_card .feature_card_text .feature_card_description {
+    font-size: 15px;
+    color: rgba(128, 128, 128, 0.544);
+}
+
+
+.productShowcase .headerContainer {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.productShowcase .headerContainer h2 {
+    font-size: 36px;
+    margin-bottom: 14px;
+}
+
+
+.productShowcase .headerContainer p{
+    color: gray;
+}
+.productContainer{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding-top: 35px;
+}
+.productContainer .productCard{
+    border: 1px solid rgba(0, 0, 0, 0.058);
+}
+
+.productContainer .productCard .imageContainer img{
+    width: 300px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.209);
+}
+
+.productContainer .productCard .informationContainer{
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+.productContainer .productCard .informationContainer h4{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.productContainer .productCard .informationContainer p{
+    font-size: 22px;
+}
+.productContainer .productCard .informationContainer p del{
+    color: rgba(128, 128, 128, 0.627);
+}
+.productContainer .productCard .informationContainer .buttonContainer .viewAndWish{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 10px;
+}
+.productContainer .productCard .informationContainer .buttonContainer .viewAndWish button{
+    width: 120px;
+    height: 35px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 0;
+    /* button color added inline style */
+}
+.productContainer .productCard .informationContainer .buttonContainer .addToCart {
+   display: flex; 
+   justify-content: center;
+   align-items: center;
+   margin-top: 10px;
+}
+.productContainer .productCard .informationContainer .buttonContainer .addToCart button{
+    width: 120px;
+    height: 35px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 0;
+    /* button color added inline style */
+}
+
+.about{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background:    
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('./asset/banner.jpg');
+    background-size: cover;
+    background-position: bottom;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    height: 550px;
+    color: white;
+    text-align: center;
+}
+
+.about h4{
+    font-size: 76px;
+    color: skyblue;
+}
+
+.about p{
+    font-size: 20px;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.footer img{
+    width: 200px;
+}
+
+.footer p{
+    width: 550px;
+    text-align: center;
+    color: rgb(174, 166, 166);
+}
+.footer div {
+    display: flex;
+    gap: 15px;
+}
+.footer div i{
+    background-color: black;
+    color: white;
+    padding: 14px 12px;
+    border: 0;
+    border-radius: 50%;
+}
